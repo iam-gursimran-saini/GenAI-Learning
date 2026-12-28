@@ -1,0 +1,294 @@
+```gitignore
+# ==================================================
+# PYTHON
+# ==================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+.python-version
+.python_history
+
+# Python build and packaging
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+MANIFEST
+
+# Python test and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+test-results/
+*.cover
+
+# Type checking and linting
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.pyright/
+
+# ==================================================
+# VIRTUAL ENVIRONMENTS
+# ==================================================
+
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+virtualenvs/
+.conda/
+conda-env/
+
+# ==================================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==================================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.keystore
+
+secrets/
+secrets.json
+credentials.json
+service-account*.json
+client_secret*.json
+token.json
+tokens.json
+oauth_token.json
+
+# Cloud credentials
+.aws/
+.azure/
+.gcloud/
+.firebase/
+
+# ==================================================
+# JUPYTER NOTEBOOKS
+# ==================================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.jupyter/
+jupyter_runtime/
+
+# ==================================================
+# MACHINE LEARNING / DEEP LEARNING
+# ==================================================
+
+# TensorFlow / Keras
+.keras/
+.tflite/
+
+# PyTorch
+lightning_logs/
+wandb/
+mlruns/
+
+# Experiment tracking
+.mlflow/
+.dvc/tmp/
+
+# Model files - enable only if you don't want to upload
+# generated model files to GitHub.
+# *.pkl
+# *.pickle
+# *.joblib
+# *.h5
+# *.hdf5
+# *.pt
+# *.pth
+# *.ckpt
+# *.onnx
+# *.safetensors
+# *.model
+
+# ==================================================
+# GENAI / LLM / RAG
+# ==================================================
+
+# Local model downloads and caches
+.cache/
+huggingface/
+.transformers/
+sentence_transformers/
+ollama_models/
+
+# Vector databases and local indexes
+chroma/
+chroma_db/
+chroma.sqlite3
+faiss_index/
+faiss_index/
+vector_store/
+vectorstore/
+qdrant_storage/
+lancedb/
+weaviate_data/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================================================
+# DATASETS AND GENERATED DATA
+# ==================================================
+
+# Common dataset formats - uncomment if you don't
+# want to upload datasets to GitHub.
+# data/
+# datasets/
+# raw_data/
+# processed_data/
+# *.csv
+# *.tsv
+# *.parquet
+# *.feather
+# *.jsonl
+# *.xlsx
+# *.xls
+
+# Temporary data
+temp/
+tmp/
+logs/
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+*.swo
+
+# ==================================================
+# PERSONAL / PRIVATE DOCUMENTS
+# ==================================================
+
+Resume*
+resume*
+CV*
+cv*
+*synopsis*
+*personal*
+*private*
+*confidential*
+
+# Personal identity and financial documents
+*aadhaar*
+*pan_card*
+*passport*
+*bank_statement*
+*marksheet*
+*certificate_personal*
+
+# ==================================================
+# DOCUMENTS - SELECTIVE
+# ==================================================
+
+# Uncomment if you don't want to upload PDFs.
+# *.pdf
+
+# Uncomment if you don't want to upload Word documents.
+# *.doc
+# *.docx
+
+# ==================================================
+# NODE.JS / FRONTEND
+# ==================================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnpm-store/
+
+# Build output
+.next/
+.nuxt/
+.vuepress/dist/
+dist/
+out/
+coverage/
+
+# ==================================================
+# IDEs AND EDITORS
+# ==================================================
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# JupyterLab
+.jupyter/
+
+# ==================================================
+# OPERATING SYSTEM FILES
+# ==================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==================================================
+# GIT / MISCELLANEOUS
+# ==================================================
+
+*.orig
+*.rej
+*.patch
+*.stackdump
+*.pid
+*.seed
+```
